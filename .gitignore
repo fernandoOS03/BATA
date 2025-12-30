@@ -28,7 +28,6 @@ STS
 
 VS Code
 
-.vscode/
 
 --- REACT / NODE (Frontend) ---
 
@@ -51,3 +50,5 @@ frontend/.eslintcache
 .DS_Store
 Thumbs.db
 /.metadata/
+config.bat
+node_modules
